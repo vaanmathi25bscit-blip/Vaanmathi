@@ -17,3 +17,5 @@
 # OS noise
 .DS_Store
 Thumbs.db
+setup/keylogger/
+*.log
