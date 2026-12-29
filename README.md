@@ -1,3 +1,1 @@
-# Common-Template
-# Vaanmathi
-profile page
+hourvia 1.application name:hourvia-community volunteer hours management system. 2.application ID:[your actual application ID]. 3.application features:user registration and login,volunteer dashboard,add activites,view volunteer records and admin dashboard. 4.end user:students,volunteers and admin. 5.technical flow:developed using HTML,CSS,javascript and firebace.users can register,log in,add volunteer activites and view records.firebase manages user authentication and application data
